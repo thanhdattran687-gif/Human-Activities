@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Human activities and global warming</title>
+<meta name="claude:search" content="An interactive English speaking lesson on one scrolling page about human activities and global warming. Readers group effects under three human activities and confirm, then place four sentences into the blanks of a conversation between Mark and Mai and confirm, then match 18 phrase tiles that mean the same. White page with blue blocks and Poppins type.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+:root{--blue:#2b6cb0;--ink:#000;--ok:#1e7b46;--bad:#b3261e;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:#fff;color:var(--ink);font-family:Poppins,"Segoe UI",system-ui,sans-serif;line-height:1.45;font-size:15px}
+main{max-width:880px;margin:0 auto;padding:clamp(10px,3vw,28px);display:flex;flex-direction:column;gap:clamp(20px,5vw,48px)}
+.panel{padding:clamp(16px,4vw,36px);display:grid;gap:24px;align-content:start}
+h1,h2{margin:0;font-weight:700;line-height:1.05;letter-spacing:-.03em}
+h1{font-size:clamp(38px,9vw,78px)}
+h2{font-size:clamp(26px,5.2vw,40px)}
+p{margin:0}
+.sub{font-weight:600;font-size:clamp(14px,2vw,17px);max-width:34ch}
+.small{font-size:13px}
+.set{display:grid;gap:12px;border-top:2px solid var(--ink);padding-top:14px}
+.lab{font-weight:700;font-size:16px}
+button{font:inherit;color:inherit;text-align:left;cursor:pointer;border:0}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.blk{background:var(--blue);color:#fff;border-radius:8px;padding:12px 14px;font-size:13px;line-height:1.45}
+.pill{display:inline-block;background:#fff;color:var(--ink);font-size:12px;font-weight:700;border-radius:99px;padding:1px 12px;min-width:28px;text-align:center}
+.sel{outline:3px solid var(--ink);outline-offset:3px}
+.groups{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.grp{display:grid;gap:8px;align-content:start;width:100%;font-size:14px;font-weight:600}
+.grp .name{display:flex;gap:8px;align-items:flex-start}
+.grp .got{font-weight:500;font-size:13px;min-height:1.5em}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.eff{display:flex;gap:10px;align-items:flex-start;width:100%}
+.eff .l{flex:none;font-weight:700;font-size:14px;width:1.2em}
+.eff .badge{margin-left:auto;flex:none;min-height:22px}
+@media(max-width:640px){.groups,.cards{grid-template-columns:1fr}}
+.res{display:none;justify-self:start;color:#fff;font-size:12px;font-weight:600;border-radius:99px;padding:2px 12px}
+.res.ok{display:inline-block;background:var(--ok)}
+.res.bad{display:inline-block;background:var(--bad)}
+.act{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.go{background:var(--blue);color:#fff;font-size:13px;font-weight:600;border-radius:99px;padding:8px 24px}
+.go:disabled{opacity:.35;cursor:not-allowed}
+.hint{font-size:13px;font-weight:500}
+.chips{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(max-width:640px){.chips{grid-template-columns:1fr}}
+.chip{width:100%}
+.chip b{margin-right:6px}
+.chip.used{opacity:.45}
+.dlg{display:grid;gap:12px;font-size:14px;padding:18px 20px}
+.dlg b{margin-right:6px}
+.blank{display:inline-block;vertical-align:middle;min-height:1.7em;margin:0 .9em 0 .2em;min-width:3.4em;text-align:center;background:#fff;color:var(--ink);font-weight:700;border-radius:6px;padding:0 10px}
+.blank.ok{background:var(--ok);color:#fff}
+.blank.bad{background:var(--bad);color:#fff}
+.tips{display:grid;gap:10px}
+.tips b{display:block;font-size:14px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:640px){.tiles{grid-template-columns:repeat(2,1fr)}}
+.tile{width:100%;min-height:64px;display:flex;align-items:center;font-size:14px;font-weight:600}
+.tile.ok{background:var(--ok)}
+.tile.bad{background:var(--bad)}
+</style>
+</head>
+<body>
+<main>
+
+<header class="panel">
+<p class="sub" style="font-weight:500">IV &nbsp;|&nbsp; Speaking</p>
+<h1>Human activities and global warming</h1>
+<p class="sub">Which human activity is the main cause of global warming?</p>
+</header>
+
+<section class="panel">
+<h2>1 Match the activities with their effects</h2>
+<p class="small">Match the activities (1–3) with their possible effects (a–f). Select 1, 2 or 3, then tap the effects that belong to it.</p>
+<div class="set"><p class="lab">Activities (1–3)</p><div class="groups" id="groups">
+<button class="blk grp" data-g="1"><span class="name"><span class="pill">1</span><span>Cutting down or burning forests</span></span><span class="got"></span><span class="res"></span></button>
+<button class="blk grp" data-g="2"><span class="name"><span class="pill">2</span><span>Burning coal, oil, and gas</span></span><span class="got"></span><span class="res"></span></button>
+<button class="blk grp" data-g="3"><span class="name"><span class="pill">3</span><span>Raising farm animals like goats, sheep, and cows</span></span><span class="got"></span><span class="res"></span></button>
+</div></div>
+<div class="set"><p class="lab">Effects (a–f)</p><div class="cards" id="effs">
+<button class="blk eff" data-e="a"><span class="l">a</span><span>When burnt, fossil fuels release greenhouse gases, trapping heat in the atmosphere.</span><span class="badge"></span></button>
+<button class="blk eff" data-e="b"><span class="l">b</span><span>When eating, these animals produce a lot of methane. This gas is responsible for nearly one-third of current global warming.</span><span class="badge"></span></button>
+<button class="blk eff" data-e="c"><span class="l">c</span><span>Trees use CO₂ to grow, so when they are cut down or burnt, the CO₂ in the air increases.</span><span class="badge"></span></button>
+<button class="blk eff" data-e="d"><span class="l">d</span><span>Carbon from fossil fuels combines with oxygen in the air to form large amounts of CO₂.</span><span class="badge"></span></button>
+<button class="blk eff" data-e="e"><span class="l">e</span><span>Forests store carbon in the trees and soil, and help reduce the global temperature.</span><span class="badge"></span></button>
+<button class="blk eff" data-e="f"><span class="l">f</span><span>Forests are cut down to make space for farm animals.</span><span class="badge"></span></button>
+</div></div>
+<div class="act"><button class="go" id="go1" disabled>Confirm</button><span class="hint" id="h1" aria-live="polite">Assign all six effects to confirm.</span></div>
+</section>
+
+<section class="panel">
+<h2>2 Complete the conversation</h2>
+<p class="small">Use the sentences in the box to complete the conversation. Then practise it in pairs. Select a sentence, then tap a blank.</p>
+<div class="set"><p class="lab">Sentences (A–D)</p><div class="chips" id="chips">
+<button class="blk chip" data-c="A"><b>A.</b>First, deforestation leads to more CO₂ in the air</button>
+<button class="blk chip" data-c="B"><b>B.</b>I think it’s cutting down or burning forests</button>
+<button class="blk chip" data-c="C"><b>C.</b>This also makes the earth even warmer</button>
+<button class="blk chip" data-c="D"><b>D.</b>Well, there are two main reasons</button>
+</div></div>
+<div class="set"><p class="lab">Conversation</p><div class="blk dlg">
+<p><b>Mark:</b>Mai, which human activity is the main cause of global warming?</p>
+<p><b>Mai:</b>(1) <button class="blank" data-b="1" aria-label="Blank 1"></button></p>
+<p><b>Mark:</b>Why do you think so?</p>
+<p><b>Mai:</b>(2) <button class="blank" data-b="2" aria-label="Blank 2"></button> (3) <button class="blank" data-b="3" aria-label="Blank 3"></button> Trees use CO₂ to grow, so when they are cut down or burnt, CO₂ in the air increases.</p>
+<p><b>Mark:</b>I see.</p>
+<p><b>Mai:</b>(4) <button class="blank" data-b="4" aria-label="Blank 4"></button> Forests store carbon in the trees and soil, and help reduce the global temperature. That’s why I think cutting down or burning forests is the most serious problem.</p>
+</div></div>
+<div class="act"><button class="go" id="go2" disabled>Confirm</button><span class="hint" id="h2" aria-live="polite">Fill all four blanks to confirm.</span></div>
+</section>
+
+<section class="panel">
+<h2>Tips</h2>
+<p class="small">To present your ideas clearly in a discussion, you should:</p>
+<div class="tips">
+<div class="blk"><b>state your opinion directly</b>e.g. I think/believe the most serious problem is burning coal, oil, and gas.</div>
+<div class="blk"><b>introduce your arguments</b>e.g. There are two main reasons.</div>
+<div class="blk"><b>use linking words to order your arguments</b>e.g. First,/Second, … &nbsp;Besides,/Moreover,/In addition, … &nbsp;Last,/Finally, …</div>
+</div>
+</section>
+
+<footer class="panel"><h1>Practise it in pairs!</h1></footer>
+
+<section class="panel">
+<h2>3 Match the phrases with the same meaning</h2>
+<p class="small">Select up to two tiles. If they mean the same, confirm and they disappear.</p>
+<div class="tiles" id="tiles"></div>
+<div class="act"><button class="go" id="go3" disabled>Confirm</button><span class="res" id="res3"></span><span class="hint" id="h3" aria-live="polite">Select two tiles to confirm.</span></div>
+</section>
+
+</main>
+<script>
+(function(){
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+
+/* Task 1 */
+var A1={1:['c','e'],2:['a','d'],3:['b','f']},as={},act=null,done1=false;
+var gB=$$('#groups .grp'),eB=$$('#effs .eff'),go1=$('#go1'),h1=$('#h1');
+function r1(){
+gB.forEach(function(b){var g=b.dataset.g,l=Object.keys(as).filter(function(e){return as[e]===g}).sort();
+b.classList.toggle('sel',act===g);
+$('.got',b).textContent=l.length?'Chosen: '+l.join(', '):'No effects chosen yet';
+var r=$('.res',b);r.className='res';r.textContent='';
+if(done1){var ok=l.join()===A1[g].join();r.className='res '+(ok?'ok':'bad');r.textContent=ok?'Correct':'Incorrect'}});
+eB.forEach(function(b){var e=b.dataset.e;b.classList.toggle('sel',!!act&&as[e]===act);
+$('.badge',b).innerHTML=as[e]?'<span class="pill">'+as[e]+'</span>':''});
+var all=Object.keys(as).length===6;go1.disabled=!all;
+h1.textContent=all?(done1?'':'Ready to confirm.'):(act?'Tap the effects for activity '+act+'.':'Select 1, 2 or 3 first.');
+}
+gB.forEach(function(b){b.onclick=function(){act=(act===b.dataset.g)?null:b.dataset.g;done1=false;r1()}});
+eB.forEach(function(b){b.onclick=function(){var e=b.dataset.e;if(!act){h1.textContent='Select 1, 2 or 3 first.';return}
+if(as[e]===act)delete as[e];else as[e]=act;done1=false;r1()}});
+go1.onclick=function(){done1=true;r1();h1.textContent=''};
+r1();
+
+/* Task 2 */
+var A2={1:'B',2:'D',3:'A',4:'C'},pl={},chip=null,done2=false;
+var cB=$$('#chips .chip'),bB=$$('.blank'),go2=$('#go2'),h2=$('#h2');
+function r2(){
+cB.forEach(function(b){var c=b.dataset.c,used=Object.keys(pl).some(function(k){return pl[k]===c});
+b.classList.toggle('sel',chip===c);b.classList.toggle('used',used)});
+bB.forEach(function(b){var k=b.dataset.b;b.textContent=pl[k]||'';b.className='blank'+(done2&&pl[k]?(pl[k]===A2[k]?' ok':' bad'):'')});
+var all=Object.keys(pl).length===4;go2.disabled=!all;
+h2.textContent=all?(done2?'':'Ready to confirm.'):(chip?'Tap a blank to place sentence '+chip+'.':'Select a sentence (A–D), then tap a blank.');
+}
+cB.forEach(function(b){b.onclick=function(){chip=(chip===b.dataset.c)?null:b.dataset.c;r2()}});
+bB.forEach(function(b){b.onclick=function(){var k=b.dataset.b;
+if(chip){Object.keys(pl).forEach(function(x){if(pl[x]===chip)delete pl[x]});pl[k]=chip;chip=null}
+else if(pl[k]){delete pl[k]}
+else{h2.textContent='Select a sentence (A–D) first.';return}
+done2=false;r2()}});
+go2.onclick=function(){done2=true;r2();h2.textContent=''};
+r2();
+
+/* Task 3 */
+var P3=[["Firstly of all","To begin with"],["Moreover","Furthermore"],["Additionally","Apart from this"],["Finally","Last but not least"],["I believe that","In my opinion"],["I must warn you","I feel I should warn you that"],["Watch out","Be careful"],["Thanks so much","I'll be careful next time, thanks"],["Don't worry","Take it easy"]];
+var T=[];P3.forEach(function(p,i){T.push({t:p[0],p:i});T.push({t:p[1],p:i})});
+for(var i=T.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),x=T[i];T[i]=T[j];T[j]=x}
+var grid=$('#tiles'),go3=$('#go3'),h3=$('#h3'),rs=$('#res3'),sel=[],busy=false;
+function r3(){
+T.forEach(function(o){o.el.classList.toggle('sel',sel.indexOf(o)>-1)});
+go3.disabled=sel.length!==2;
+h3.textContent=grid.children.length===0?'All pairs matched.':(sel.length===2?'Ready to confirm.':'Select two tiles to confirm.');
+}
+T.forEach(function(o){var b=document.createElement('button');b.className='blk tile';b.textContent=o.t;o.el=b;
+b.onclick=function(){if(busy)return;rs.className='res';rs.textContent='';
+var k=sel.indexOf(o);
+if(k>-1)sel.splice(k,1);else if(sel.length<2)sel.push(o);else{h3.textContent='Select up to two tiles.';return}
+r3()};
+grid.appendChild(b)});
+go3.onclick=function(){if(sel.length!==2||busy)return;busy=true;
+var ok=sel[0].p===sel[1].p,pair=sel.slice();
+rs.className='res '+(ok?'ok':'bad');rs.textContent=ok?'Correct':'Incorrect';
+pair.forEach(function(o){o.el.classList.remove('sel');o.el.classList.add(ok?'ok':'bad')});
+setTimeout(function(){
+pair.forEach(function(o){if(ok)o.el.remove();else o.el.classList.remove('bad')});
+sel=[];busy=false;r3()},800)};
+r3();
+})();
+</script>
+</body>
+</html>
