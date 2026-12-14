@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Human activities and global warming</title>
-<meta name="claude:search" content="An interactive English speaking lesson on one scrolling page about human activities and global warming. Readers group effects under three human activities and confirm, then place four sentences into the blanks of a conversation between Mark and Mai and confirm, then match 18 phrase tiles that mean the same. White page with blue blocks and Poppins type.">
+<meta name="claude:search" content="An interactive English speaking lesson on one scrolling page about human activities and global warming. Readers group effects under three human activities and confirm, then place four sentences into the blanks of a conversation between Mark and Mai and confirm, then match 18 phrase tiles that mean the same, then work through warning phrases and a farming topic. White page with blue blocks and Poppins type.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 <style>
@@ -99,7 +99,7 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 <button class="blk chip" data-c="C"><b>C.</b>This also makes the earth even warmer</button>
 <button class="blk chip" data-c="D"><b>D.</b>Well, there are two main reasons</button>
 </div></div>
-<div class="set"><p class="lab">Conversation</p><div class="blk dlg">
+<div class="set"><p class="lab">Conversation</p><div class="blk dlg" id="t2">
 <p><b>Mark:</b>Mai, which human activity is the main cause of global warming?</p>
 <p><b>Mai:</b>(1) <button class="blank" data-b="1" aria-label="Blank 1"></button></p>
 <p><b>Mark:</b>Why do you think so?</p>
@@ -129,6 +129,71 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 <div class="act"><button class="go" id="go3" disabled>Confirm</button><span class="res" id="res3"></span><span class="hint" id="h3" aria-live="polite">Select two tiles to confirm.</span></div>
 </section>
 
+<header class="panel">
+<p class="sub" style="font-weight:500">VII &nbsp;|&nbsp; Communication and Culture / CLIL</p>
+<h1 style="font-size:clamp(30px,7vw,56px)">Everyday English: giving and responding to warnings</h1>
+</header>
+
+<section class="panel">
+<h2>1 Complete the conversation</h2>
+<p class="small">Complete the conversation with the expressions in the box. Then practise it in pairs. Select an expression, then tap a blank.</p>
+<div class="set"><p class="lab">Expressions (A–D)</p><div class="chips" id="chips4">
+<button class="blk chip" data-c="A"><b>A.</b>Thanks so much</button>
+<button class="blk chip" data-c="B"><b>B.</b>I must warn you</button>
+<button class="blk chip" data-c="C"><b>C.</b>Don’t worry</button>
+<button class="blk chip" data-c="D"><b>D.</b>Watch out</button>
+</div></div>
+<div class="set"><p class="lab">Conversation</p><div class="blk dlg" id="t4">
+<p><b>Jane:</b>Hi, Nga. Is that a coal-burning stove?</p>
+<p><b>Nga:</b>Hi. Yes, my dad bought it last week. It heats up our home very quickly. Let me put in some more coal.</p>
+<p><b>Jane:</b>(1) <button class="blank" data-b="1" aria-label="Blank 1"></button> You’re too close and will burn yourself!</p>
+<p><b>Nga:</b>(2) <button class="blank" data-b="2" aria-label="Blank 2"></button> I’m very careful.</p>
+<p><b>Jane:</b>Yes, it feels very warm, but (3) <button class="blank" data-b="3" aria-label="Blank 3"></button> burning coal produces soot.</p>
+<p><b>Nga:</b>Oh no, I didn’t know that. (4) <button class="blank" data-b="4" aria-label="Blank 4"></button> I’ll tell my dad.</p>
+</div></div>
+<div class="act"><button class="go" id="go4" disabled>Confirm</button><span class="hint" id="h4" aria-live="polite">Fill all four blanks to confirm.</span></div>
+</section>
+
+<section class="panel">
+<h2>2 Work in pairs</h2>
+<p class="small">Use the model in 1 to make similar conversations for these situations. One of you is Student A, the other is Student B. Use the expressions below to help you.</p>
+<div class="set"><p class="lab">Situations</p><div class="cards" style="grid-template-columns:1fr">
+<div class="blk"><span class="pill">1</span> Student A is burning rubbish. Student B is warning him/her about the dangers of open waste burning to people’s health and the environment.</div>
+<div class="blk"><span class="pill">2</span> Student B is building a campfire. Student A is warning him/her about the risk of starting a forest fire and the health risks.</div>
+</div></div>
+<div class="set"><p class="lab">Useful expressions</p><div class="cards">
+<div class="blk"><b style="display:block;margin-bottom:6px">Giving warnings</b>I wouldn’t … if I were you.<br>Watch out (for something)!<br>I (must) warn you …<br>Mind your …</div>
+<div class="blk"><b style="display:block;margin-bottom:6px">Responding to warnings</b>Thanks for (the) warning.<br>I’ll be (more) careful (next time).<br>Thanks.<br>Oh, really? I didn’t know that. Thanks so much.</div>
+</div></div>
+</section>
+
+<header class="panel">
+<p class="sub" style="font-weight:500">CLIL</p>
+<h1 style="font-size:clamp(30px,7vw,56px)">Reducing the environmental impact of farming</h1>
+</header>
+
+<section class="panel">
+<h2>1 Tick the pictures</h2>
+<p class="small">Read the text in your textbook and tick the pictures that show ways to reduce global warming. Tap a picture to tick it.</p>
+<div class="set"><p class="lab">Pictures (1–5)</p><div class="groups" id="pics">
+<button class="blk grp pic" data-p="1"><span class="name"><span class="pill">1</span><span>A cow wearing a face mask</span></span><span class="got"></span><span class="res"></span></button>
+<button class="blk grp pic" data-p="2"><span class="name"><span class="pill">2</span><span>A diagram of cow methane emissions (burp 95%, fart 5%)</span></span><span class="got"></span><span class="res"></span></button>
+<button class="blk grp pic" data-p="3"><span class="name"><span class="pill">3</span><span>Deer in a forest</span></span><span class="got"></span><span class="res"></span></button>
+<button class="blk grp pic" data-p="4"><span class="name"><span class="pill">4</span><span>Rows of rice growing in a field</span></span><span class="got"></span><span class="res"></span></button>
+<button class="blk grp pic" data-p="5"><span class="name"><span class="pill">5</span><span>Cut-down trees in a forest</span></span><span class="got"></span><span class="res"></span></button>
+</div></div>
+<div class="act"><button class="go" id="go6" disabled>Confirm</button><span class="hint" id="h6" aria-live="polite">Tick at least one picture to confirm.</span></div>
+</section>
+
+<section class="panel">
+<h2>2 Work in groups</h2>
+<p class="small">Discuss the following questions.</p>
+<div class="cards" style="grid-template-columns:1fr">
+<div class="blk"><b style="display:block">What farming activities in Viet Nam do you think have negative impact on the global temperature?</b></div>
+<div class="blk"><b style="display:block">What do you think are the alternatives to those activities?</b></div>
+</div>
+</section>
+
 </main>
 <script>
 (function(){
@@ -156,7 +221,7 @@ r1();
 
 /* Task 2 */
 var A2={1:'B',2:'D',3:'A',4:'C'},pl={},chip=null,done2=false;
-var cB=$$('#chips .chip'),bB=$$('.blank'),go2=$('#go2'),h2=$('#h2');
+var cB=$$('#chips .chip'),bB=$$('#t2 .blank'),go2=$('#go2'),h2=$('#h2');
 function r2(){
 cB.forEach(function(b){var c=b.dataset.c,used=Object.keys(pl).some(function(k){return pl[k]===c});
 b.classList.toggle('sel',chip===c);b.classList.toggle('used',used)});
@@ -197,6 +262,39 @@ setTimeout(function(){
 pair.forEach(function(o){if(ok)o.el.remove();else o.el.classList.remove('bad')});
 sel=[];busy=false;r3()},800)};
 r3();
+
+/* Task 4 */
+function fill(cs,bs,gs,hs,ans){
+var cB=$$(cs),bB=$$(bs),go=$(gs),h=$(hs),pl={},chip=null,done=false;
+function r(){
+cB.forEach(function(b){var c=b.dataset.c,u=Object.keys(pl).some(function(k){return pl[k]===c});b.classList.toggle('sel',chip===c);b.classList.toggle('used',u)});
+bB.forEach(function(b){var k=b.dataset.b;b.textContent=pl[k]||'';b.className='blank'+(done&&pl[k]?(pl[k]===ans[k]?' ok':' bad'):'')});
+var all=Object.keys(pl).length===4;go.disabled=!all;
+h.textContent=all?(done?'':'Ready to confirm.'):(chip?'Tap a blank to place expression '+chip+'.':'Select an expression (A–D), then tap a blank.');
+}
+cB.forEach(function(b){b.onclick=function(){chip=(chip===b.dataset.c)?null:b.dataset.c;r()}});
+bB.forEach(function(b){b.onclick=function(){var k=b.dataset.b;
+if(chip){Object.keys(pl).forEach(function(x){if(pl[x]===chip)delete pl[x]});pl[k]=chip;chip=null}
+else if(pl[k]){delete pl[k]}
+else{h.textContent='Select an expression (A–D) first.';return}
+done=false;r()}});
+go.onclick=function(){done=true;r();h.textContent=''};
+r();
+}
+fill('#chips4 .chip','#t4 .blank','#go4','#h4',{1:'D',2:'C',3:'B',4:'A'});
+
+/* CLIL 1 */
+var A6={1:true,3:true,4:true},pk={},d6=false,pB=$$('#pics .pic'),go6=$('#go6'),h6=$('#h6');
+function r6(){
+pB.forEach(function(b){var p=b.dataset.p,on=!!pk[p];b.classList.toggle('sel',on);$('.got',b).textContent=on?'Ticked':'Not ticked';
+var r=$('.res',b);r.className='res';r.textContent='';
+if(d6){var ok=on===!!A6[p];r.className='res '+(ok?'ok':'bad');r.textContent=ok?'Correct':'Incorrect'}});
+var any=Object.keys(pk).length>0;go6.disabled=!any;
+h6.textContent=any?(d6?'':'Ready to confirm.'):'Tick at least one picture to confirm.';
+}
+pB.forEach(function(b){b.onclick=function(){var p=b.dataset.p;if(pk[p])delete pk[p];else pk[p]=true;d6=false;r6()}});
+go6.onclick=function(){d6=true;r6();h6.textContent=''};
+r6();
 })();
 </script>
 </body>
