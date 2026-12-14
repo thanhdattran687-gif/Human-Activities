@@ -284,11 +284,11 @@ r();
 fill('#chips4 .chip','#t4 .blank','#go4','#h4',{1:'D',2:'C',3:'B',4:'A'});
 
 /* CLIL 1 */
-var A6={1:true,3:true,4:true},pk={},d6=false,pB=$$('#pics .pic'),go6=$('#go6'),h6=$('#h6');
+var A6={1:true,4:true},pk={},d6=false,pB=$$('#pics .pic'),go6=$('#go6'),h6=$('#h6');
 function r6(){
 pB.forEach(function(b){var p=b.dataset.p,on=!!pk[p];b.classList.toggle('sel',on);$('.got',b).textContent=on?'Ticked':'Not ticked';
 var r=$('.res',b);r.className='res';r.textContent='';
-if(d6){var ok=on===!!A6[p];r.className='res '+(ok?'ok':'bad');r.textContent=ok?'Correct':'Incorrect'}});
+if(d6&&on){var ok=!!A6[p];r.className='res '+(ok?'ok':'bad');r.textContent=ok?'Correct':'Incorrect'}});
 var any=Object.keys(pk).length>0;go6.disabled=!any;
 h6.textContent=any?(d6?'':'Ready to confirm.'):'Tick at least one picture to confirm.';
 }
